@@ -48,7 +48,7 @@
     {
       "name": "____username____",
       "message": "Enter your github username/org",
-      "default": "city-of-san-francisco",
+      "default": "san-francisco-data",
       "required": true
     }
   ]
