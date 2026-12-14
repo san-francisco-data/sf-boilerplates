@@ -60,8 +60,8 @@ To populate this database:
 
 ## Related
 
-- [housing-sample-db](https://github.com/city-of-san-francisco/housing-sample-db) - Example implementation
-- [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) - Project templates
+- [housing-sample-db](https://github.com/san-francisco-data/housing-hub/tree/main/packages/housing-sample-db) - Example implementation
+- [sf-boilerplates](https://github.com/san-francisco-data/sf-boilerplates) - Project templates
 
 ## License
 

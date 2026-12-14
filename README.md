@@ -1,9 +1,9 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/san-francisco-data/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
 </p>
 
 # sf-boilerplates
@@ -39,7 +39,7 @@ Since this is a custom boilerplates repository (not the default pgpm-boilerplate
 ### Create a New Workspace
 
 ```bash
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates
+pgpm init workspace --repo san-francisco-data/sf-boilerplates
 ```
 
 This creates a new workspace directory with all the scaffolding needed for a San Francisco Data project.
@@ -50,13 +50,13 @@ Once inside a workspace, create a new database module:
 
 ```bash
 cd my-workspace
-pgpm init --repo city-of-san-francisco/sf-boilerplates
+pgpm init --repo san-francisco-data/sf-boilerplates
 ```
 
 Or explicitly specify the module template:
 
 ```bash
-pgpm init module --repo city-of-san-francisco/sf-boilerplates
+pgpm init module --repo san-francisco-data/sf-boilerplates
 ```
 
 ## Usage Examples
@@ -67,13 +67,13 @@ The `--repo` option tells pgpm to fetch templates from this repository instead o
 
 ```bash
 # Create a workspace
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates
+pgpm init workspace --repo san-francisco-data/sf-boilerplates
 
 # Create a module (inside a workspace)
-pgpm init --repo city-of-san-francisco/sf-boilerplates
+pgpm init --repo san-francisco-data/sf-boilerplates
 
 # Explicitly create a module
-pgpm init module --repo city-of-san-francisco/sf-boilerplates
+pgpm init module --repo san-francisco-data/sf-boilerplates
 ```
 
 ### Using --boilerplate to Select Templates
@@ -82,17 +82,17 @@ The `--boilerplate` flag provides an interactive prompt to select from all avail
 
 ```bash
 # Interactive selection of available boilerplates
-pgpm init --boilerplate --repo city-of-san-francisco/sf-boilerplates
+pgpm init --boilerplate --repo san-francisco-data/sf-boilerplates
 ```
 
 You can also combine `--boilerplate` with a specific template name:
 
 ```bash
 # Use workspace boilerplate
-pgpm init workspace --boilerplate --repo city-of-san-francisco/sf-boilerplates
+pgpm init workspace --boilerplate --repo san-francisco-data/sf-boilerplates
 
 # Use module boilerplate
-pgpm init module --boilerplate --repo city-of-san-francisco/sf-boilerplates
+pgpm init module --boilerplate --repo san-francisco-data/sf-boilerplates
 ```
 
 ### Using --dir for Template Variants
@@ -101,10 +101,10 @@ If this repository contains multiple template variants (e.g., `default`, `pnpm`,
 
 ```bash
 # Use templates from the 'pnpm' variant directory
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates --dir pnpm
+pgpm init workspace --repo san-francisco-data/sf-boilerplates --dir pnpm
 
 # Use templates from the 'default' variant directory (explicit)
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates --dir default
+pgpm init workspace --repo san-francisco-data/sf-boilerplates --dir default
 ```
 
 ### Using a Specific Branch
@@ -113,10 +113,10 @@ Use `--from-branch` to scaffold from a specific branch or tag:
 
 ```bash
 # Use templates from a feature branch
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates --from-branch develop
+pgpm init workspace --repo san-francisco-data/sf-boilerplates --from-branch develop
 
 # Use templates from a specific release tag
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates --from-branch v1.0.0
+pgpm init workspace --repo san-francisco-data/sf-boilerplates --from-branch v1.0.0
 ```
 
 ### Complete Example Workflow
@@ -127,11 +127,11 @@ pgpm docker start
 eval "$(pgpm env)"
 
 # 2. Create a new workspace for your SF civic app
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates
+pgpm init workspace --repo san-francisco-data/sf-boilerplates
 cd my-sf-app
 
 # 3. Create your first database module
-pgpm init --repo city-of-san-francisco/sf-boilerplates
+pgpm init --repo san-francisco-data/sf-boilerplates
 cd packages/my-module
 
 # 4. Add a database change
@@ -274,7 +274,7 @@ If you create a new variant directory at the root level, update `.boilerplates.j
 Or create a new variant and let users select it with `--dir`:
 
 ```bash
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates --dir my-variant
+pgpm init workspace --repo san-francisco-data/sf-boilerplates --dir my-variant
 ```
 
 ## Caching
